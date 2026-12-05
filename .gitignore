@@ -1,0 +1,7 @@
+*.pdf
+.env
+.venv/
+__pycache__/
+*.py[cod]
+support.sqlite3*
+bot_backup.py
